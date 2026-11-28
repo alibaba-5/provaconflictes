@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 text editat a main
+=======
+bla bla bla
+>>>>>>> branca-secundaria
